@@ -1,0 +1,239 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f6f8fa; color:#222; }
+.container { max-width:1100px; margin:20px auto; padding:20px; }
+header h1 { margin: 0 0 10px; }
+.card { background: white; padding:16px; border-radius:8px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); margin-bottom:16px; }
+form label { display:block; margin-bottom:8px; }
+input[type="text"], input[type="number"] { padding:8px; width:100%; margin-top:4px; }
+fieldset { border:1px solid #ddd; padding:8px; margin:8px 0; }
+button { padding:10px 14px; background:#0b69ff; color:white; border:none; border-radius:6px; cursor:pointer; }
+.apps-table { width:100%; border-collapse:collapse; }
+.apps-table th, .apps-table td { text-align:left; padding:8px; border-bottom:1px solid #eee; }
+.msg.success { margin-top:12px; color:green; }
+.msg.error { margin-top:12px; color:red; }
+/* ---- Page Background ---- */
+/* ==== PAGE BACKGROUND & LAYOUT ==== */
+.page {
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #a8d7ff 0%,
+    #d2eaff 45%,
+    #f2f8ff 100%
+  );
+  padding: 30px 16px;
+  font-family: "Inter", sans-serif;
+}
+
+
+
+.shell {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ==== HEADER ==== */
+.title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.subtitle {
+  margin: 6px 0 20px;
+  font-size: 14px;
+  text-align: center;
+  color: #6b7280;
+}
+
+/* ==== MAIN SECTIONS ==== */
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* On big screens: two columns */
+@media (min-width: 900px) {
+  .layout {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: flex-start;
+  }
+}
+
+/* ==== CARDS ==== */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 22px 24px;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.08);
+}
+
+/* ==== FORM ELEMENTS ==== */
+form label {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  padding: 8px 10px;
+  font-size: 14px;
+  margin-top: 4px;
+  margin-bottom: 10px;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Checkboxes spacing */
+input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+/* Primary button */
+button,
+input[type="submit"] {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+  border: none;
+  color: #fff;
+  padding: 9px 22px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}
+
+/* ==== TABLE STYLING ==== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+thead {
+  background: #eef2ff;
+}
+
+th,
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Status pill look */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-conditional {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-ready {
+  background: #dcfce7;
+  color: #166534;
+}
+/* HEADER LAYOUT */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;  /* logo left, text centered */
+  padding: 0 20px;
+  position: relative;
+}
+
+/* LOGO SIZE */
+.logo {
+  height: 100px;
+  margin-right: auto; /* stick logo to the left */
+}
+
+/* CENTER TITLE BLOCK */
+.header-center {
+  position: absolute;       /* allows perfect centering */
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.title {
+  font-size: 32px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 4px;
+  font-size: 15px;
+  color: #556;
+}
+/* Thin HDFC Blue Top Border */
+.top-border {
+  width: 100%;
+  height: 6px;                /* thickness */
+  background-color: #004C8F;  /* HDFC blue */
+}
+/* ==== FOOTER ==== */
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  padding: 15px 0;
+  font-size: 14px;
+  color: #777;
+}
+
+.footer span {
+  font-weight: 600;
+  color: #004C8F;  /* HDFC Blue */
+}
+/* Icon next to labels */
+.icon {
+  margin-right: 6px;
+  vertical-align: middle;
+  color: var(--hdfc-blue);
+  font-size: 18px;
+}
+
+/* Button icon */
+.icon-btn {
+  margin-right: 6px;
+  font-size: 18px;
+}
+
+.btn-submit {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.icon-status {
+  margin-right: 6px;
+  font-size: 14px;
+}

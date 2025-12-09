@@ -1,0 +1,119 @@
+{
+  "applications": [
+    {
+      "id": "-wciqxvxa_enNjzmdhcs2",
+      "businessName": "Medical shop",
+      "turnover": 500000,
+      "investment": 100000,
+      "classification": "Micro",
+      "docs": {
+        "kyc": true,
+        "income": true,
+        "businessProof": true
+      },
+      "decision": {
+        "status": "Ready for Appraisal"
+      },
+      "createdAt": "2025-12-08T18:01:40.416Z"
+    },
+    {
+      "id": "EAdfU7vpt6y3evJlE6IDB",
+      "businessName": "xyz",
+      "turnover": 200000,
+      "investment": 50000,
+      "classification": "Micro",
+      "docs": {
+        "kyc": true,
+        "income": true,
+        "businessProof": false
+      },
+      "decision": {
+        "status": "Conditional Approval",
+        "reason": "Business proof missing"
+      },
+      "createdAt": "2025-12-08T18:02:03.875Z"
+    },
+    {
+      "id": "2qRSQj22yqRRFgRYfUGLG",
+      "businessName": "clothes",
+      "turnover": 500000,
+      "investment": 20000,
+      "classification": "Micro",
+      "docs": {
+        "kyc": true,
+        "income": true,
+        "businessProof": true
+      },
+      "decision": {
+        "status": "Ready for Appraisal"
+      },
+      "createdAt": "2025-12-08T18:59:51.074Z"
+    },
+    {
+      "id": "tu9xTY6K485AgGGMWvH-3",
+      "businessName": "MyEnterprises",
+      "turnover": 100000,
+      "investment": 100000,
+      "classification": "Micro",
+      "docs": {
+        "kyc": true,
+        "income": false,
+        "businessProof": true
+      },
+      "decision": {
+        "status": "On Hold",
+        "reason": "Income proof missing"
+      },
+      "createdAt": "2025-12-08T19:45:30.325Z"
+    },
+    {
+      "id": "GBXXLGy-s1yij2onxwbQl",
+      "businessName": "Small shop",
+      "turnover": 200000,
+      "investment": 100000,
+      "classification": "Micro",
+      "docs": {
+        "kyc": false,
+        "income": true,
+        "businessProof": true
+      },
+      "decision": {
+        "status": "Rejected",
+        "reason": "KYC missing"
+      },
+      "createdAt": "2025-12-08T19:46:02.615Z"
+    },
+    {
+      "id": "nX99ty9OBg3w86yot9lVP",
+      "businessName": "Bussiness",
+      "turnover": 50000000000000,
+      "investment": 10000000000000,
+      "classification": "Medium",
+      "docs": {
+        "kyc": true,
+        "income": true,
+        "businessProof": true
+      },
+      "decision": {
+        "status": "Ready for Appraisal"
+      },
+      "createdAt": "2025-12-08T19:58:23.182Z"
+    },
+    {
+      "id": "Xdfkz3YPf5GcmYm8ydi8e",
+      "businessName": "Textile ",
+      "turnover": 500000,
+      "investment": 100000,
+      "classification": "Micro",
+      "docs": {
+        "kyc": true,
+        "income": true,
+        "businessProof": true
+      },
+      "decision": {
+        "status": "Ready for Appraisal"
+      },
+      "createdAt": "2025-12-09T13:23:38.345Z"
+    }
+  ]
+}
